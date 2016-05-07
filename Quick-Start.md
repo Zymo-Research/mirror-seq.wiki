@@ -10,7 +10,7 @@ Please don't go away. I really mean running the command. You need to create a wo
 
 Run this command in your console.
 ```
-docker run -d -v <YOUR WORKPLACE>:/workplace \
+docker run -d -v <YOUR WORKPLACE>:/workspace \
   zymoresearch/mirror-seq \
   -1 <READ 1 FILENAME> -2 <READ 2 FILENAME> \
   -g <GENOME INDEX FOLDER NAME> --bed
