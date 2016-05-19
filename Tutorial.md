@@ -10,13 +10,13 @@ Please reference the [Install Docker part in Quick Start](https://github.com/Zym
 # Run
 * Open `terminal` if you are not already in a terminal
 * Change directory to the directory with test dataset.
-* Run the command. (It will download the [Docker image (1GB)](https://hub.docker.com/r/zymoresearch/mirror-seq/) first and run Mirror-seq analysis tool.)
+* Run the command. (It will download the latest [Docker image (1GB)](https://hub.docker.com/r/zymoresearch/mirror-seq/) and run Mirror-seq analysis tool.)
 ``` 
 docker pull zymoresearch/mirror-seq
 docker run -v `pwd`:/workspace zymoresearch/mirror-seq -1 test_R1.fastq.gz -2 test_R2.fastq.gz -g control --bed
 ```
 
 # Results
-The running time is less than a minute plus downloading docker images if your image version is not the latest. Here are the expected result files:
+It should take less than one minute to run it. Here are the expected result files:
 
 * **Processed Fastq Files** All your Fastq files will be adapter, filled-in nucleotides, and quality trimmed.
