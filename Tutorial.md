@@ -13,7 +13,7 @@ Please reference the [Install Docker part in Quick Start](https://github.com/Zym
 * Run the command. (It will download the latest [Docker image (1GB)](https://hub.docker.com/r/zymoresearch/mirror-seq/) and run Mirror-seq analysis tool.)
 ``` 
 docker pull zymoresearch/mirror-seq
-docker run -v `pwd`:/workspace zymoresearch/mirror-seq -1 test_R1.fastq.gz -2 test_R2.fastq.gz -g control --bed
+docker run --rm -v `pwd`:/workspace zymoresearch/mirror-seq -1 test_R1.fastq.gz -2 test_R2.fastq.gz -g control --bed --non_directional
 ```
 
 # Results
