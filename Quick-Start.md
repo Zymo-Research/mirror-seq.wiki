@@ -1,7 +1,9 @@
 The **Qucik Start** is the easiest 1 step analysis. Just type in the command below. You will find results in your workspace in several hours. We created a [Docker image](https://hub.docker.com/r/zymoresearch/mirror-seq/) to solve the dependency problem and you can use either Windows, MacOS, or Linux to run the analysis.
 
 ## 0 - Install Docker
-You may think I am lying (It's two steps!!!), but Docker is the only prerequisite of Quick Start. Follow Docker official installation instructions to install Docker ([Windows](https://docs.docker.com/windows/step_one/), [MacOS](https://docs.docker.com/mac/step_one/), [Linux](https://docs.docker.com/linux/step_one/)). For Earlier verisons of Windows (Windows 8, 7 etc.) please use the [Docker Toolbox] (https://www.docker.com/products/docker-toolbox). And this is the [link] (https://docs.docker.com/toolbox/overview/) to follow to install Docker Toolbox. 
+You may think I am lying (It's two steps!!!), but Docker is the only prerequisite of Quick Start. Follow Docker official installation instructions to install Docker ([Windows](https://docs.docker.com/windows/step_one/), [MacOS](https://docs.docker.com/mac/step_one/), [Linux](https://docs.docker.com/linux/step_one/)). 
+
+**Note:** For Earlier verisons of Windows (Windows 8, 7 etc.) please use the [Docker Toolbox] (https://www.docker.com/products/docker-toolbox). And this is the [link] (https://docs.docker.com/toolbox/overview/) to follow to install Docker Toolbox. 
 
 ## 1 - Run
 Please don't go away. I really mean running the command. You need to create a workspace directory (`<YOUR WORKSPACE>`) and put the following files inside:
